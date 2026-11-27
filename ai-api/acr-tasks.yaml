@@ -1,0 +1,7 @@
+version: v1.1.0
+steps:
+  - build: -t $Registry/ai-api:{{.Run.ID}} -t $Registry/ai-api:latest .
+  - cmd: $Registry/ai-api:{{.Run.ID}} python -c "import app; print('import ok')"
+  - push:
+    - $Registry/ai-api:{{.Run.ID}}
+    - $Registry/ai-api:latest
