@@ -12,4 +12,6 @@ def index():
 
 @app.get("/health")
 def health():
-    return {"status": "ok"}
+    return {"status": "ok"} 
+
+# trigger test Fri, Nov 27, 2026 11:42:10 AM
